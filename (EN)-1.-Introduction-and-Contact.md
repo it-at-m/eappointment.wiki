@@ -1,4 +1,4 @@
-### (EN) Introduction
+### Introduction
 
 <img src="https://github.com/it-at-m/eappointment/blob/main/zmsapi/public/doc/logo.png?raw=true" width="150" align="right">
 
@@ -27,7 +27,7 @@ The ZMS system is intended to manage human waiting queues. It has the following 
 [ZMSAPI Documentation](https://it-at-m.github.io/eappointment/zmsapi/public/doc/index.html)
 [ZMSCITIZENAPI Documentation](https://it-at-m.github.io/eappointment/zmscitizenapi/public/doc/index.html)
 
-### (EN) Contact
+### Contact
 
 [Overview](https://opensource.muenchen.de/software/zeitmanagementsystem.html)
 BerlinOnline Stadtportal GmbH & Co KG Contact: 
