@@ -1,0 +1,1 @@
+[Raw CHANGELOG.md](https://raw.githubusercontent.com/it-at-m/eappointment/main/CHANGELOG.md)
