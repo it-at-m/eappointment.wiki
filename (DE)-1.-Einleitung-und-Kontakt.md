@@ -1,3 +1,4 @@
+### Einleitung
 <img src="https://github.com/it-at-m/eappointment/blob/main/zmsapi/public/doc/logo.png?raw=true" width="150" align="right">
 
 Dieses Monorepo enthält die München-spezifischen Anpassungen der ursprünglichen Berliner Version. Das ursprüngliche Projekt kannst du hier erkunden: https://gitlab.com/eappointment/eappointment
@@ -26,7 +27,7 @@ Das ZMS-System dient zur Verwaltung von Warteschlangen für Menschen. Es bietet 
 [ZMSAPI-Dokumentation](https://it-at-m.github.io/eappointment/zmsapi/public/doc/index.html)
 [ZMSCITIZENAPI-Dokumentation](https://it-at-m.github.io/eappointment/zmscitizenapi/public/doc/index.html)
 
-### (DE) Kontakt
+### Kontakt
 BerlinOnline Stadtportal GmbH & Co KG Kontakt: 
 
 Munich Kontakt: it@M - opensource@muenchen.de
